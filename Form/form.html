@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form</title>
+</head>
+<body>
+    
+<form action="">
+    <!-- Selanjutnya mingisi elemen yang terdapat dalam form.
+     (Input, Textarea, Select, Button, Label) -->
+    
+     <!-- Contoh TextField -->
+    <label for="username">username :</label> 
+    <input type="text" id="username">
+    <br>
+
+    <label for="password">password :</label>
+    <input type="password" id="password">
+    <br>
+
+    <!-- Radio Button -->
+    <input type="radio" id="pria" name="jeniskelamin"><label for="pria">pria</label>
+    <input type="radio" id="wanita" name="jeniskelamin"><label for="wanita">wanita</label>
+    <br>
+
+    <!-- Check-Box -->
+    <input type="checkbox" id="menyanyi"><label for="menyanyi">Menyanyi</label>
+    <input type="checkbox" id="mcoding"><label for="coding">Coding</label>
+    <input type="checkbox" id="olahraga"><label for="olahraga">Olahraga</label>
+    <br><br>
+
+    <!-- Combo-Box -->
+    <label for="kota">Asal Kota :</label>
+    <select id="kota">
+        <option>Karawang</option>
+        <option>Bandung</option>
+        <option>Solo</option>
+    </select>
+    <br><br>
+
+    <!-- TextArea  -->
+    <label for="keterangan">Keterangan :</label>
+    <br>
+    <textarea name="keterangan" id="keterangan"></textarea>
+
+    <button>Kirim!</button>
+</form>
+
+</body>
+</html>
